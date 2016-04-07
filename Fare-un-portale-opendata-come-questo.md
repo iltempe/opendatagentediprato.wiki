@@ -1,4 +1,4 @@
-Vuoi creare un portale opendata come questo? E' semplice! Puoi fare tutto online. Ricordati sempre però che il portale sarà uno strumento per divulgare i dati, ma sono i dati la cosa che ti serve, e soprattutto i processi per rilasciare dati utili da riusare per il tuo territorio.
+Vuoi creare un portale opendata come questo? E' semplice! Puoi fare tutto online. Ricordati sempre però che il portale sarà uno strumento per divulgare i dati, ma sono i dati la cosa che ti serve, e soprattutto i processi per rilasciare dati utili da riusare per il tuo territorio. Non dimenticarti di [segnalarmi](mailto:pratosmart@gmail.com) il tuo portale per finire sulla mappa dei portali JKAN italiani!
 
 Questo portale è stato creato a partire dal framework JKAN e registrandoti su Github puoi farne uno anche tu. 
 
