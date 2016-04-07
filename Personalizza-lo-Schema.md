@@ -7,26 +7,26 @@ JKAN ha alcuni campi nei dataset, come il `titolo`, `organizzazione`, `manutento
 ## Configurazione
 | Proprietà | Descrizione |
 | --- | --- |
-| `field_name` | The name of the field that gets put into the dataset file in the `_datasets/` directory |
-| `label` | The human-readable label that is printed on the form |
-| `placeholder` | An optional placeholder value. Defaults to the `label` |
-| `form_template` | Optional path to a form template, which gets passed the `field` object, a `field_name` string and a `value` string. See `_includes/form/` directory for examples. Defaults to `form/text.html` |
-| `display_template` | Optional path to template used on dataset display page, which gets passed the `field` object, a `field_name` string and a `value` string. See `_includes/display/` directory for examples. |
-| `datajson` | Optional corresponding [data.json](https://project-open-data.cio.gov/v1.1/schema/) property, written in dot notation (ex. `contactPoint.fn`) |
-| `values` | For fields that use the `form/dropdown.html` form template, a list of values |
+| `field_name` | il nome del campo che vuoi inserire nel file che poi inserirai in `_datasets/` |
+| `label` | l'etichetta che vuoi dare al campo che aggiungi |
+| `placeholder` | un valore opzionale che puoi dare al placeholder, di default è la label |
+| `form_template` | un path opzionale al template, che devi passare come un `field`, una stringa `field_name` e una stringa `value`. Guarda la directory `_includes/form/` come esempi. Il default è `form/text.html` |
+| `display_template` | Path opzionale al template usato sulla pagina del dataset passato come un `field`, una stringa `field_name` e una stringa `value`. Guarda la directory `_includes/display/` come esempi. |
+| `datajson` | Opzionale [data.json](https://project-open-data.cio.gov/v1.1/schema/) proprietà, scritta in dot notation (ex. `contactPoint.fn`) |
+| `values` | Per i campi che usa il form template `form/dropdown.html`, una lista di valori |
 
-Any additional properties will be passed to the form/display templates in the `field` object, so fields are pretty extensible.
+Ogni proprietà addizionale sarà passata ai template form/display nell'oggetto field, in modo che i campi saranno di fatto estendibili.
 
 ## Campi personalizzabili
-Your schema file should always include the below system fields. You can set their `label`, `form_template`, etc. to whatever you like, but keep their `field_name` as follows so JKAN's core functionality will still work.
+Il file di schema dovrebbe sempre includere i campi di sistema scritti sotto. Puoi settare la loro label, template...ma considera che il 'field_name' deve restare quello di JKAN perchè il portale funzioni.
 
 **Campi del Dataset**
-* `Titolo`
-* `Organizzazione`
-* `Note`
-* `Categoria`
+* title
+* organization
+* notes
+* category
 
 **Campi delle risorse**
-* `nome`
-* `url`
-* `formato`
+* name
+* url
+* format
