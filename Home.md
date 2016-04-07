@@ -8,7 +8,9 @@ Secondo la definizione, sono dati di tipo aperto, i dati che presentano le segue
 * sono accessibili attraverso le tecnologie dell'informazione e della comunicazione, sono adatti all'utilizzo automatico da parte di programmi per elaboratori e sono provvisti dei relativi metadati;
 * sono resi disponibili gratuitamente attraverso le tecnologie dell'informazione e della comunicazione, ivi comprese le reti telematiche pubbliche e private, oppure sono resi disponibili ai costi marginali sostenuti per la loro riproduzione e divulgazione.
 
-Rilasciare dati aperti genera valore per il proprio territorio e chiunque può farlo. Questa è una piattaforma a scopo sperimentale e divulgativo. Usandola e contattando chi l'ha sviluppata si contribuisce a migliorarla. Non si tratta di un portale ufficiale, ma costruito da persone che vogliano mettere a disposizione un po' del loro tempo per divulgare dati utili al loro territorio. Scopo è far capire ai cittadini di Prato (e non solo) quale sia il valore generato dai dati aperti e come possano essere condivisi con tutti ed utilizzati.
+Rilasciare dati aperti genera valore per il proprio territorio e chiunque può farlo. 
+
+Questa è una piattaforma a scopo sperimentale e divulgativo. Usandola e contattando chi l'ha sviluppata si contribuisce a migliorarla. Non si tratta di un portale ufficiale, ma costruito da persone che vogliano mettere a disposizione un po' del loro tempo per divulgare dati utili al loro territorio. Scopo è far capire ai cittadini di Prato (e non solo) quale sia il valore generato dai dati aperti e come possano essere condivisi con tutti ed utilizzati.
 
 I dati archiviati qui non sono rilasciati direttamente da una Pubblica Amministrazione, ma da cittadini, questo portale non vuole in alcun modo entrare "in concorrenza" con portali esistenti della Pubblica Amministrazione, ma può contribuire a valorizzare dati già esistenti, rilasciati da pubbliche amministrazioni indicandone la fonte e l'ente di provenienza.
 
