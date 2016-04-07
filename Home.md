@@ -14,4 +14,4 @@ Questa è una piattaforma a scopo sperimentale e divulgativo. Usandola e contatt
 
 I dati archiviati qui non sono rilasciati direttamente da una Pubblica Amministrazione, ma da cittadini, questo portale non vuole in alcun modo entrare "in concorrenza" con portali esistenti della Pubblica Amministrazione, ma può contribuire a valorizzare dati già esistenti, rilasciati da pubbliche amministrazioni indicandone la fonte e l'ente di provenienza.
 
-Tutti i dati pubblicati sul presente portale (a meno di diversa indicazione inserita dal manutentore) sono da considerarsi pubblicati con licenza Creative Commons CC BY v4.0. Nessuna responsabilità sulla pubblicazione di dati non pubblicabili è da attribuirsi al progettista del portale
+Tutti i dati pubblicati sul presente portale (a meno di diversa indicazione inserita dal manutentore) sono da considerarsi pubblicati con licenza [Creative Commons CC BY v4.0](https://creativecommons.org/licenses/by/4.0/). Nessuna responsabilità sulla pubblicazione di dati non pubblicabili è da attribuirsi al progettista del portale
