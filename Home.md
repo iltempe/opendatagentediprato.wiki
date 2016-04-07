@@ -1,6 +1,6 @@
 # Benvenuto sul WIKI di OpendataGentediPrato!
 
-Questo è un portale di opendata fatto dalla gente di Prato per la gente di Prato. Hai mai sentito parlare di opendata? Sono (usando la lingua italiana) i dati aperti. Cioè? I dati aperti sono dati che possono essere liberamente utilizzati, riutilizzati e ridistribuiti da chiunque, soggetti eventualmente alla necessità di citarne la fonte e di condividerli con lo stesso tipo di licenza con cui sono stati originariamente rilasciati. In questo portale saranno indicati link ad archivi di dati aperti che riguardano Prato. Li troverai definiti come "DATASET". Sulla base della loro provenienza e del tipo di dato potrai trovare questi dataset sottoforma di file con varie estensioni.
+Questo è un portale di opendata fatto dalla gente di Prato per la gente di Prato. Hai mai sentito parlare di opendata? Sono (usando la lingua italiana) i dati aperti. Cioè? I dati aperti sono dati che possono essere liberamente utilizzati, riutilizzati e ridistribuiti da chiunque, soggetti eventualmente alla necessità di citarne la fonte e di condividerli con lo stesso tipo di licenza con cui sono stati originariamente rilasciati. In questo portale saranno indicati link ad archivi di dati aperti che riguardano Prato. Li troverai definiti come **DATASET** ovvero "insieme di dati". Sulla base della loro provenienza e del tipo di dato potrai trovare questi dataset sottoforma di file con varie estensioni.
 
 Secondo la definizione, sono dati di tipo aperto, i dati che presentano le seguenti tre caratteristiche:
 
