@@ -4,11 +4,11 @@ E' sufficiente usare il link http://iltempe.github.io/opendatagentediprato/datas
 
 Un elemento del JSON che si ottiene per ogni dataset è ad esempio strutturato come il seguente:
 
- {
-    "title": "Biometeo",
-    "organization": "Centro Interdipartimentale Di Bioclimatologia",
-    "notes": "Biometeo di Prato rilasciate da UniversitÃ  di FIrenze fonte Centro Interpandimentale Di Bioclimatologia. Licenza CC BY 4.0. Aggiornati quotidianamente.",
-    "category": ["Ambiente","Meteo"],
-    "url": "/opendatagentediprato/datasets/biometeo/"
-  }
+>  {
+>     "title": "Biometeo",
+>     "organization": "Centro Interdipartimentale Di Bioclimatologia",
+>     "notes": "Biometeo di Prato rilasciate da UniversitÃ  di FIrenze fonte Centro Interpandimentale Di Bioclimatologia. Licenza CC BY 4.0. Aggiornati quotidianamente.",
+>     "category": ["Ambiente","Meteo"],
+>     "url": "/opendatagentediprato/datasets/biometeo/"
+>   }
 
