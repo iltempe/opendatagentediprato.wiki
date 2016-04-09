@@ -1,4 +1,14 @@
-Attualmente esiste la possibilità di avere accesso ai dataset del portale tramite un API in lettura che consente di visualizzare tutti i dataset ed i loro metadati in formato JSON.
+Attualmente esistono due possibilità per avere accesso ai dataset del portale. 
+
+
+## Accesso tramite Feed RSS
+
+Si può restare aggiornati sui dataset pubblicati sul portale usando il feed http://iltempe.github.io/opendatagentediprato/feed.xml
+che mostra gli ultimi 10 dataset pubblicati sul sito ed invia gli aggiornamenti su qualunque applicazione in grado di leggere la tecnologia feed RSS.
+
+## Accesso tramite file JSON
+
+Esiste una semplice API in lettura che consente di visualizzare tutti i dataset ed i loro metadati in formato JSON.
 
 Nativamente JKAN consente di avere accesso ai dataeset tramite il link
 
@@ -15,4 +25,3 @@ Un elemento del JSON che si ottiene per ogni dataset è ad esempio strutturato c
      `"category": ["Ambiente","Meteo"],`
      `"url": "/opendatagentediprato/datasets/biometeo/"`
   `}`
-
