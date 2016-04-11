@@ -17,3 +17,6 @@ Usare Github è un buon metodo per archiviare dati specialmente se i dati che ha
 * possibilità di inizializzare il repository con un file Readme che spieghi cosa si trova nel repository
 * possibilità di aggiungere un file di licenza per l'uso del progetto.
 Se vuoi vedere un esempio di repository che contiene dati guarda [opendataprato](https://github.com/iltempe/opendataprato)
+
+## Archiviare periodicamente dati da Openstreetmap su Github
+Per archiviare periodicamente dati da Openstreetmap su Github puoi seguire [questo tutorial](http://iltempe.github.io/blog/2016/04/11/estrarre-dati-da-openstreetmap-e-visualizzarli.html). In questo modo puoi creare dati dentro file geoJson che poi potrai rilasciare tramite il portale.
