@@ -20,3 +20,6 @@ Se vuoi vedere un esempio di repository che contiene dati guarda [opendataprato]
 
 ## Archiviare periodicamente dati da Openstreetmap su Github
 Per archiviare periodicamente dati da Openstreetmap su Github puoi seguire [questo tutorial](http://iltempe.github.io/blog/2016/04/11/estrarre-dati-da-openstreetmap-e-visualizzarli.html). In questo modo puoi creare dati dentro file geoJson che poi potrai rilasciare tramite il portale. In più se i dati sono archiviati su Github puoi anche visualizzarli direttamente nel tuo repository.
+
+## Convertire dati geografici da un formato in GEOJSON
+Se hai necessità di convertire dati georeferenziati nel formato GEOJSON che è visualizzabile su Github puoi far riferimento a [questo tutorial](http://iltempe.github.io/blog/2016/04/13/convertire-dati-georiferiti-senza-troppo-sforzo.html) che ti mostra come puoi convertire un file KML in GEOJSON ed archiviarlo su Github per visualizzarlo.
